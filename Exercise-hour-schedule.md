@@ -1,6 +1,6 @@
 | Week | Date | Exercise Hour Activity |  | Project State |
 | ---: | --- | --- | --- | --- |
-| 1 | 20&#x2011;Sep&#x2011;17 | [Intro](../Important slides/Practical web development basics.pdf) | [Getting started](wiki/Task-1-Getting-Started) | |
+| 1 | 20&#x2011;Sep&#x2011;17 | [Intro](../blob/master/Important%20slides/Practical%20web%20development%20basics.pdf) | [Getting started](wiki/Task-1-Getting-Started) | |
 | 2 | 27&#x2011;Sep&#x2011;17 | [Project](wiki/Project-Description), [Teamwork](wiki/Teamwork) | [Write a software requirements specification](wiki/Task-2-Write-An-SRS) | [kick-off](wiki/Project-Description) |
 | 3 | 04&#x2011;Oct&#x2011;17 | Meetings | | |
 | 4 | 11&#x2011;Oct&#x2011;17 | Meetings | | |
