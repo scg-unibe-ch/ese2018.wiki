@@ -2,6 +2,7 @@
 
 ## Useful tutorials
 
+* To get started with Angular you can refer [this video](https://www.youtube.com/watch?v=AaNZBrP26LQ) & follow [this tutorial](https://coursetro.com/posts/code/154/Angular-6-Tutorial---Learn-Angular-6-in-this-Crash-Course). For more resources on specific topics, simple Google search will bring you dedicated tutorials!
 * [How to make HTTP requests to REST API from Angular application](https://www.djamware.com/post/5b87894280aca74669894414/angular-6-httpclient-consume-restful-api-example)
 
 # Express
