@@ -6,7 +6,7 @@
 * [How to make HTTP requests to REST API from Angular application](https://www.djamware.com/post/5b87894280aca74669894414/angular-6-httpclient-consume-restful-api-example)
 
 # Express
-
+For ORM (database connection) you should look at [sequalize](http://docs.sequelizejs.com/)
 # Git
 These tutorials can help you understand Git workflows [Understanding the GitHub flow](https://guides.github.com/introduction/flow/) & [Comparing Workflows
 ](https://www.atlassian.com/git/tutorials/comparing-workflows) 
