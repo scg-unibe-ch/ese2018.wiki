@@ -16,3 +16,7 @@ These tutorials can help you understand Git workflows [Understanding the GitHub 
 [How to deploy Angular app on Heroku](https://medium.com/@hellotunmbi/how-to-deploy-angular-application-to-heroku-1d56e09c5147)
 
 [How to deploy express app on Heroku](https://devcenter.heroku.com/articles/deploying-nodejs)
+
+# General
+
+[Understanding CORS](https://medium.com/@baphemot/understanding-cors-18ad6b478e2b)
