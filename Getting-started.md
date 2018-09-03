@@ -8,7 +8,7 @@
 # Express
 
 # Git
-## These tutorials can help you understand Git workflows [Understanding the GitHub flow](https://guides.github.com/introduction/flow/) & [Comparing Workflows
+These tutorials can help you understand Git workflows [Understanding the GitHub flow](https://guides.github.com/introduction/flow/) & [Comparing Workflows
 ](https://www.atlassian.com/git/tutorials/comparing-workflows) 
 
 # Heroku
