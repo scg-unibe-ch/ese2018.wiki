@@ -1,5 +1,9 @@
 # Angular
 
+## Useful tutorials
+
+* [How to make HTTP requests to REST API from Angular application](https://www.djamware.com/post/5b87894280aca74669894414/angular-6-httpclient-consume-restful-api-example)
+
 # Express
 
 # Git
