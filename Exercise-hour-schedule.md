@@ -12,5 +12,5 @@
 | 10 | 21&#x2011;Nov&#x2011;18 | Meetings | | |
 | 11 | 28&#x2011;Nov&#x2011;18 | Meetings | | |
 | 12 | 05&#x2011;Dec&#x2011;18 | Meetings | | [Milestone 3]() |
-| 13 | 12&#x2011;Dec&#x2011;18 | [Project presentations](wiki/Task-5-Project-Presentation)<br/>[Team 2](https://github.com/scg-unibe-ch/ese2017-team2), [Team 3](https://github.com/scg-unibe-ch/ese2017-team3), [Team 6](https://github.com/scg-unibe-ch/ese2017-team6), [Team 9](https://github.com/scg-unibe-ch/ese2017-team9) | | [Milestone 3: Parmigiano](wiki/Project-Description#Parmigiano) | |
-| 14 | 19&#x2011;Dec&#x2011;18 | [Project presentations](wiki/Task-5-Project-Presentation)<br/>[Team 1](https://github.com/scg-unibe-ch/ese2017-team1), [Team 4](https://github.com/scg-unibe-ch/ese2017-team4), [Team 7](https://github.com/scg-unibe-ch/ese2017-team7), [Team 8](https://github.com/scg-unibe-ch/ese2017-team8) | | |
+| 13 | 12&#x2011;Dec&#x2011;18 | [Project presentations]() | | | |
+| 14 | 19&#x2011;Dec&#x2011;18 | [Project presentations]() | | |
