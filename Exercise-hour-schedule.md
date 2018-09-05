@@ -1,6 +1,6 @@
 | Week | Date | Exercise Hour Activity |  | Project State |
 | ---: | --- | --- | --- | --- |
-| 1 | 20&#x2011;Sep&#x2011;17 | [Intro](../blob/master/Important%20slides/Practical%20web%20development%20basics.pdf) | [Getting started](Getting-started) | |
+| 1 | 19&#x2011;Sep&#x2011;18 | [Intro](../blob/master/Important%20slides/Practical%20web%20development%20basics.pdf) | [Getting started](Getting-started) | |
 | 2 | 27&#x2011;Sep&#x2011;17 | [Project](wiki/Project-Description) | | [kick-off](wiki/Project-Description) |
 | 3 | 04&#x2011;Oct&#x2011;17 | Meetings | | |
 | 4 | 11&#x2011;Oct&#x2011;17 | Meetings | | |
