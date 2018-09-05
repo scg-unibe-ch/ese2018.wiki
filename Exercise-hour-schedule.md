@@ -14,3 +14,12 @@
 | 12 | 05&#x2011;Dec&#x2011;18 | Meetings | | [Milestone 3]() |
 | 13 | 12&#x2011;Dec&#x2011;18 | [Project presentations]() | | | |
 | 14 | 19&#x2011;Dec&#x2011;18 | [Project presentations]() | | |
+
+## A consolidated list of project deliverables 
+1. Project README
+2. Some sort of project documentation: SRS, backlog, sprint schedule
+3. Biweekly report about biggest challenges and risks, and learning outcomes
+4. Git tags for milestones
+5. Deployment script/manual
+6. Final presentation
+7. Final software
