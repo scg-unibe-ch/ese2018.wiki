@@ -7,10 +7,13 @@
 | 4 | 11&#x2011;Oct&#x2011;18 | | Requirements release to be implemented in next two weeks | |
 | 5 | 17&#x2011;Oct&#x2011;18 | Meetings | | |
 | 6 | 24&#x2011;Oct&#x2011;18 | Meetings |  | |
+| 6 | 25&#x2011;Oct&#x2011;18 | | Requirements release to be implemented in next two weeks | |
 | 7 | 31&#x2011;Nov&#x2011;18 | Meetings | | |
 | 8 | 07&#x2011;Nov&#x2011;18 | Meetings |  | [Milestone 2]() |
+| 8 | 08&#x2011;Nov&#x2011;18 | | Requirements release to be implemented in next two weeks | |
 | 9 | 14&#x2011;Nov&#x2011;18 | Meetings | | |
 | 10 | 21&#x2011;Nov&#x2011;18 | Meetings | | |
+| 10 | 22&#x2011;Nov&#x2011;18 | | Requirements release to be implemented in next two weeks | |
 | 11 | 28&#x2011;Nov&#x2011;18 | Meetings | | |
 | 12 | 05&#x2011;Dec&#x2011;18 | Meetings | | [Milestone 3]() |
 | 13 | 12&#x2011;Dec&#x2011;18 | [Project presentations]() | | | |
