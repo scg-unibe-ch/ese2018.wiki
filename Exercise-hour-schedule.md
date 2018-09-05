@@ -4,6 +4,7 @@
 | 2 | 26&#x2011;Sep&#x2011;18 | Meeting | | |
 | 3 | 03&#x2011;Oct&#x2011;18 | Meetings | | |
 | 4 | 10&#x2011;Oct&#x2011;18 | Meetings | | [Milestone 1]() |
+| 4 | 11&#x2011;Oct&#x2011;18 | | Requirements release to be implemented in next two weeks | |
 | 5 | 17&#x2011;Oct&#x2011;18 | Meetings | | |
 | 6 | 24&#x2011;Oct&#x2011;18 | Meetings |  | |
 | 7 | 31&#x2011;Nov&#x2011;18 | Meetings | | |
