@@ -1,6 +1,6 @@
 | Week | Date | Exercise Hour Activity |  | Project State |
 | ---: | --- | --- | --- | --- |
-| 1 | 19&#x2011;Sep&#x2011;18 | [Intro](../blob/master/Important%20slides/Practical%20web%20development%20basics.pdf) | [Getting started](Getting-started) | |
+| 1 | 19&#x2011;Sep&#x2011;18 | Introductory presentations by student assistants [Introduction to web development](../blob/master/Important%20slides/Practical%20web%20development%20basics.pdf), [Introduction to Angular](../blob/master/Important%20slides/Angular-%20a%20short%20introduction.pdf) | [Getting started](Getting-started) | |
 | 2 | 26&#x2011;Sep&#x2011;18 | [Project](wiki/Project-Description) | | [kick-off](wiki/Project-Description) |
 | 3 | 03&#x2011;Oct&#x2011;18 | Meetings | | |
 | 4 | 10&#x2011;Oct&#x2011;18 | Meetings | | |
