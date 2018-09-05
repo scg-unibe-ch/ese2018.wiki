@@ -1,4 +1,4 @@
-| Week | Date | Exercise Hour Activity |  | Project State |
+| Week | Date | Exercise Hour Activity | miscellaneous | Project State |
 | ---: | --- | --- | --- | --- |
 | 1 | 19&#x2011;Sep&#x2011;18 | Introductory presentations by student assistants [Introduction to web development](../blob/master/Important%20slides/Practical%20web%20development%20basics.pdf), [Introduction to Angular](../blob/master/Important%20slides/Angular-%20a%20short%20introduction.pdf) | Requirements release to be implemented in next one month | |
 | 2 | 26&#x2011;Sep&#x2011;18 | Meeting | | |
