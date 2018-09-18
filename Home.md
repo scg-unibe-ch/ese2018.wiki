@@ -12,7 +12,7 @@ The web application will be built as a REST API serving JSON data, and an indepe
 ## Express
 For ORM (database connection) you should look at [sequalize](http://docs.sequelizejs.com/)
 ## Git
-These tutorials can help you understand Git workflows [Understanding the GitHub flow](https://guides.github.com/introduction/flow/) & [Comparing Workflows
+These tutorials can help you understand Git [branching](https://nvie.com/posts/a-successful-git-branching-model/), workflows [Understanding the GitHub flow](https://guides.github.com/introduction/flow/) & [Comparing Workflows
 ](https://www.atlassian.com/git/tutorials/comparing-workflows) 
 
 ## Heroku
