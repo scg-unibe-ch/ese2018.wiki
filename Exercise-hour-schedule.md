@@ -1,6 +1,6 @@
 | Week | Date | Exercise Hour Activity | Miscellaneous | Project State |
 | ---: | --- | --- | --- | --- |
-| 1 | 19&#x2011;Sep&#x2011;18 | Introductory presentations by student assistants: Introduce Project, repo, and Piazza, [Introduction to web development](../blob/master/Important%20slides/Practical%20web%20development%20basics.pdf), [Introduction to Angular](../blob/master/Important%20slides/Angular-%20a%20short%20introduction.pdf), Introduction to HTML CSS  | Requirements release to be implemented until first milestone | |
+| 1 | 19&#x2011;Sep&#x2011;18 | Introductory presentations by student assistants: Introduction to Project, repo, and Piazza, [Introduction to web development](../blob/master/Important%20slides/Practical%20web%20development%20basics.pdf), [Introduction to Angular](../blob/master/Important%20slides/Angular-%20a%20short%20introduction.pdf), Introduction to HTML CSS  | Requirements release to be implemented until first milestone | |
 | 2 | 26&#x2011;Sep&#x2011;18 | [Introduction to Git]() <br> Meeting | | |
 | 3 | 03&#x2011;Oct&#x2011;18 | Meetings | | |
 | 4 | 10&#x2011;Oct&#x2011;18 | Meetings | Requirements release to be implemented in next two weeks | [Milestone 1](https://github.com/scg-unibe-ch/ese2018/wiki/Milestones) |
