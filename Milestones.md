@@ -10,7 +10,7 @@ Once you are done with these requirements, we expect to see as deliverables a gi
 
 * CRUD operations for account creation + Authentication + Authorisation
   - Job postings are public
- - Students do not need to register
- - Every job posting has to be approved by an admin
+  - Students do not need to register
+  - Every job posting has to be approved by an admin
 
 # Milestone 3
