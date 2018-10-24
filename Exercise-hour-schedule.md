@@ -5,11 +5,11 @@
 | 3 | 03&#x2011;Oct&#x2011;18 | Meetings | | |
 | 4 | 10&#x2011;Oct&#x2011;18 | Meetings | Requirements release to be implemented in next two weeks | [Milestone 1](https://github.com/scg-unibe-ch/ese2018/wiki/Milestones) |
 | 5 | 17&#x2011;Oct&#x2011;18 | Meetings | | |
-| 6 | 24&#x2011;Oct&#x2011;18 | Meetings | Requirements release to be implemented in next two weeks | |
+| 6 | 24&#x2011;Oct&#x2011;18 | Meetings | |
 | 7 | 31&#x2011;Nov&#x2011;18 | Meetings | | |
 | 8 | 07&#x2011;Nov&#x2011;18 | Meetings | Requirements release to be implemented in next two weeks | [Milestone 2]() |
 | 9 | 14&#x2011;Nov&#x2011;18 | Meetings | | |
-| 10 | 21&#x2011;Nov&#x2011;18 | Meetings | Requirements release to be implemented in next two weeks  | |
+| 10 | 21&#x2011;Nov&#x2011;18 | Meetings | | |
 | 11 | 28&#x2011;Nov&#x2011;18 | Meetings | | |
 | 12 | 05&#x2011;Dec&#x2011;18 | Meetings | | [Milestone 3]() |
 | 13 | 12&#x2011;Dec&#x2011;18 | [Project presentations]() | | | |
